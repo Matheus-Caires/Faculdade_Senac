@@ -68,4 +68,4 @@ INSERT INTO PessoaJuridica (razao_social, cnpj)
 VALUES ('Laranjas e Associados LTDA', '12.315.678/0001-99');
 
 INSERT INTO Fornecedor (nome_empresa, produto, contrato, serviço, prazo_entrega, fk_cnpj)
-VALUES ('Tião da Laranja', 'Suco de Laranja', 1001, 'Vender Suco de Laranja', '18/05/2026', '12.315.678/0001-99');
+VALUES ('Tião da Laranja', 'Suco de Laranja', 1001, 'Vender Suco de Laranja', '5 Dias', '12.315.678/0001-99');
